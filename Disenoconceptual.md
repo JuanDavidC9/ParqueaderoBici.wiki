@@ -1,4 +1,4 @@
 #Diagrama Conceptual
 
 
-<img width="817" height="1429" alt="Untitled" src="https://github.com/user-attachments/assets/07d3857f-4973-44a3-9b37-39ceab7ec7a1" />
+<img width="816" height="1419" alt="Untitled (2)" src="https://github.com/user-attachments/assets/faa2e0c0-eaba-4c32-a660-36dcfc818dbf" />
